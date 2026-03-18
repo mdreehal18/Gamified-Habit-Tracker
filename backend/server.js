@@ -10,8 +10,7 @@ const PORT = process.env.PORT || 5002;
 const allowedOrigins = [
   'http://localhost:5173',
   'http://localhost:3000',
-  'https://habit-tracker-9d5w.onrender.com',
-  process.env.FRONTEND_URL
+  'https://habit-tracker-4.vercel.app'
 ].filter(Boolean);
 
 app.use(cors({ origin: allowedOrigins, credentials: true }));
