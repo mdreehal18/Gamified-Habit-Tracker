@@ -11,7 +11,7 @@ const allowedOrigins = [
   'http://localhost:5173',
   'http://localhost:3000',
   'https://habit-tracker-9d5w.onrender.com',
-  process.env.FRONTEND_URL,
+  process.env.FRONTEND_URL
 ].filter(Boolean);
 
 app.use(cors({ origin: allowedOrigins, credentials: true }));
