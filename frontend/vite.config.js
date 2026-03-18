@@ -13,3 +13,4 @@ export default defineConfig({
     }
   }
 })
+FRONTEND_URL = 'https://habit-tracker-4.vercel.app'
