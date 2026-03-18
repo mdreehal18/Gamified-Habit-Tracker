@@ -44,7 +44,7 @@ const sendDailyReminder = async (user) => {
         ${user.streak.current > 0 ? `Your current streak is <strong style="color: #d97706;">🔥 ${user.streak.current} days</strong> — don't break it!` : 'Start your streak today!'}
       </p>
       <div style="text-align: center; margin: 28px 0;">
-        <a href="http://localhost:5173/dashboard" style="background: #2d6be4; color: white; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 15px;">
+        <a href="https://habit-tracker-9d5w.onrender.com/dashboard" style="background: #2d6be4; color: white; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 15px;">
           Complete Today's Habits →
         </a>
       </div>
@@ -68,7 +68,7 @@ const sendStreakMilestone = async (user, days) => {
           Incredible, ${user.firstName || 'there'}! You've maintained your habits for ${days} consecutive days.
           That puts you in the top tier of habit builders.
         </p>
-        <a href="http://localhost:5173/dashboard" style="background: #d97706; color: white; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: 600;">
+        <a href="https://habit-tracker-9d5w.onrender.com/dashboard" style="background: #d97706; color: white; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: 600;">
           Keep It Going →
         </a>
       </div>
@@ -88,7 +88,7 @@ const sendLevelUp = async (user, newLevel) => {
           Congratulations ${user.firstName || 'there'}! Your discipline has leveled you up to <strong>Level ${newLevel}</strong>.
           Keep completing habits to reach the next milestone.
         </p>
-        <a href="http://localhost:5173/leaderboard" style="background: #2d6be4; color: white; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: 600;">
+        <a href="https://habit-tracker-9d5w.onrender.com/leaderboard" style="background: #2d6be4; color: white; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: 600;">
           Check Leaderboard →
         </a>
       </div>
@@ -111,7 +111,7 @@ const sendBadgeEarned = async (user, badgeType) => {
         <div style="font-size: 64px;">🏅</div>
         <h1 style="font-size: 24px; font-weight: 800; color: #1a1714;">New Badge: ${name}</h1>
         <p style="font-size: 15px; color: #6b7280;">Your consistency earned you a new achievement. Check your profile to see it!</p>
-        <a href="http://localhost:5173/profile" style="background: #7c3aed; color: white; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: 600; margin-top: 20px; display: inline-block;">
+        <a href="https://habit-tracker-9d5w.onrender.com/profile" style="background: #7c3aed; color: white; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: 600; margin-top: 20px; display: inline-block;">
           View Badges →
         </a>
       </div>

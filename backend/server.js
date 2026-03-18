@@ -7,7 +7,14 @@ const cron = require('node-cron');
 const app = express();
 const PORT = process.env.PORT || 5002;
 
-app.use(cors({ origin: ['http://localhost:5173', 'http://localhost:3000'], credentials: true }));
+const allowedOrigins = [
+  'http://localhost:5173',
+  'http://localhost:3000',
+  'https://habit-tracker-9d5w.onrender.com',
+  process.env.FRONTEND_URL,
+].filter(Boolean);
+
+app.use(cors({ origin: allowedOrigins, credentials: true }));
 app.use(express.json({ limit: '10mb' }));
 
 mongoose.connect(process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/habitflow')
