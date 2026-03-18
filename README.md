@@ -24,3 +24,4 @@ npm run dev            # runs on port 5173
 - All routes properly authenticated
 - Fixed Community page (removed missing 'interests' field refs)
 - Route ordering fixed (profile before :clerkId)
+- all issues are fixed.
