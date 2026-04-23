@@ -1,27 +1,35 @@
-# HabitFlow - Gamified Habit Tracker v2.0
+# HabitFlow 🎯
+A gamified habit tracker to build streaks, earn XP, and level up your daily routines.
 
-## Quick Start
+🔗 **Live Demo:** [habit-tracker-4.vercel.app](https://habit-tracker-4.vercel.app/)
 
-### Backend
+## Tech Stack
+- **Frontend:** React + Vite (port 5173)
+- **Backend:** Node.js + Express + MongoDB (port 5002)
+- **Auth:** Self-contained JWT (no third-party auth)
+
+## Getting Started
+
+**Backend**
 ```bash
-cd backend && npm install
+cd backend
+npm install
 cp .env.example .env   # set MONGODB_URI and JWT_SECRET
-npm run dev            # runs on port 5002
+npm run dev
 ```
 
-### Frontend
+**Frontend**
 ```bash
-cd frontend && npm install
-npm run dev            # runs on port 5173
+cd frontend
+npm install
+npm run dev
 ```
 
-## Key Fixes from v1
-- Single User model (removed UserProfile duplicate)
-- Fixed XP level-up bug (wrong field reference)
-- Fixed streak month-boundary bug (diffDays calc)
-- Removed Clerk - now self-contained JWT auth
-- Single habit route file (removed habitRoutes.js duplicate)
-- All routes properly authenticated
-- Fixed Community page (removed missing 'interests' field refs)
-- Route ordering fixed (profile before :clerkId)
-- all issues are fixed.
+## Features
+- Track daily habits with streak counters
+- XP and level-up system for completing habits
+- Community page for social accountability
+- JWT-based authentication
+
+## License
+MIT
